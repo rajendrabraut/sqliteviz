@@ -38,7 +38,7 @@
     "sql.js": "file:./lib/sql-js",
     "tiny-emitter": "^2.1.0",
     "tinycolor2": "^1.6.0",
-    "veaury": "^2.6.3",
+    "veaury": "2.6.2",
     "vue": "3.5.13",
     "vue-final-modal": "^4.5.6",
     "vue-multiselect": "3.2.0",
