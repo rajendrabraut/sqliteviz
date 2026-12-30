@@ -39,8 +39,7 @@
             { 'meta-value': isNull || isBlob },
             { 'line-wrap': lineWrapping }
           ]"
-          >{{ cellText }}</pre
-        >
+          >{{ cellText }}</pre>
         <logs
           v-if="messages && messages.length > 0"
           :messages="messages"
